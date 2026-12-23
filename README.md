@@ -1,5 +1,11 @@
 # Customer Churn & Retention Analytics
 
+
+## Power BI Dashboard Preview
+
+![Customer Churn and Retention Dashboard](powerbi/Customer_Churn_Retention_Dashboard.png)
+
+
 ## Project Overview
 This project analyses customer churn patterns and retention trends using the IBM Telco Customer Churn dataset. The objective is to identify customer segments with higher churn rates and generate actionable business insights that can help improve customer retention.
 
