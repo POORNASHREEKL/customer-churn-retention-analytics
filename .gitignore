@@ -1,0 +1,16 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.ipynb_checkpoints/
+
+# Generated datasets
+data/cleaned_customer_churn.csv
+data/customer_churn_sql_ready.csv
+data/customer_churn_powerbi.csv
+
+# SQLite database
+data/customer_churn.db
